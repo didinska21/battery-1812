@@ -2,7 +2,7 @@
 
 [![make.fun bounty](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d) [![rank](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/didinska21/battery-1812/rank.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d) [![reward](https://make.fun/badge/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d/didinska21/battery-1812/reward.svg)](https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d)
 
-A one-line excuse (126 characters) from a phone battery dying at 12 percent, written by a stdlib-only Python program.
+A one-line excuse (139 characters) from a phone battery dying at 12 percent, written by a stdlib-only Python program.
 
 ## Run
 
@@ -19,6 +19,7 @@ cat /output/entry.txt
 The line gives the battery a smug resignation speech with concrete
 evidence: the missing 88% is itemised (flashlight, hotspot, 3 a.m.
 doomscrolling — drains every phone owner recognises), and the twist lands
-on the small object in the final words, severance of exactly one charger.
+in the final words: severance of exactly one charger, flashlight
+included — the drain it funded, handed back.
 It avoids the stock 'you ignored my warnings' angle and lands in a single
 breath.
