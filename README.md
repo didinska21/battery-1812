@@ -13,3 +13,12 @@ cat /output/entry.txt
 
 `main.py` creates `/output` if needed and writes the entry to
 `/output/entry.txt`.
+
+## Why this line
+
+The line gives the battery a smug resignation speech with concrete
+evidence: the missing 88% is itemised (flashlight, hotspot, 3 a.m.
+doomscrolling — drains every phone owner recognises), and the twist lands
+on the small object in the final words, severance of exactly one charger.
+It avoids the stock 'you ignored my warnings' angle and lands in a single
+breath.
